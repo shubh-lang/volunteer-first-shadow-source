@@ -1,0 +1,12 @@
+llm:
+  provider: gemini
+  model: gemini-1.5-flash
+  api_key: "<API_key>"
+
+confidence:
+  low_threshold: 0.6
+
+etl:
+  required_fields:
+    - member_name
+    - bio_or_comment

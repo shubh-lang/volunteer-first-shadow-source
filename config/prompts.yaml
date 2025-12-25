@@ -1,0 +1,13 @@
+persona_skill_extraction:
+  system: >
+    You extract structured volunteer insights for mentoring coordination.
+  user: |
+    Analyze the following text and return ONLY valid JSON.
+
+    Fields:
+    - skills: list of skills
+    - persona: Mentor | Needs_Guidance | Passive
+    - confidence: number between 0 and 1
+
+    Text:
+    {{bio}}
