@@ -33,13 +33,13 @@ Normalizes inconsistent fields,
 The system is organized into clear layers:
 
 Raw CSV
-↓
+->
 ETL & Normalization
-↓
+->
 AI Enrichment
-↓
+->
 SQLite Truth Layer
-↓
+->
 Query Interface (Streamlit UI)
 
 Each layer is independent, testable, and designed to evolve.
